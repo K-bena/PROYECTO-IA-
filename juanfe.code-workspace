@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "juanfe",
+			"path": "."
+		},
+		{
+			"name": ".expo",
+			"path": "../andi/.expo"
+		},
+		{
+			"name": "__pycache__",
+			"path": "../andi/__pycache__"
+		},
+		{
+			"name": "android",
+			"path": "../andi/android"
+		},
+		{
+			"name": "assets",
+			"path": "../andi/assets"
+		},
+		{
+			"name": "node_modules",
+			"path": "../andi/node_modules"
+		}
+	],
+	"settings": {}
+}

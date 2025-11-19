@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  fastapi-backend:
+    build:
+      context: .
+      dockerfile: dockerfile_fastapi
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./modelo_final.joblib:/app/modelo_final.joblib
+      - ./scaler.joblib:/app/scaler.joblib
+    restart: unless-stopped
+
+  streamlit-frontend:
+    build:
+      context: .
+      dockerfile: dockerfile_streamlit
+    ports:
+      - "8501:8501"
+    depends_on:
+      - fastapi-backend
+    restart: unless-stopped
